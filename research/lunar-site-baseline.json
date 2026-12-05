@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1",
+  "status": "proposed_unvalidated",
+  "sites": [
+    {
+      "id": "aristarchus",
+      "name": "Aristarchus Plateau",
+      "role": "primary infrastructure growth reference"
+    },
+    {
+      "id": "bhabha",
+      "name": "Bhabha Crater",
+      "role": "secondary autonomous resilience reference"
+    }
+  ],
+  "boundary_conditions": {
+    "coordinates": null,
+    "terrain_dataset": null,
+    "illumination_time_series": null,
+    "thermal_time_series": null,
+    "communications_geometry": null,
+    "regolith_properties": null
+  },
+  "metrics": [
+    "operational availability by service",
+    "unserved energy kWh",
+    "critical load served fraction",
+    "recovery time h",
+    "feeder losses kWh",
+    "dependency cascade size"
+  ],
+  "interfaces": [
+    "orbital cargo delivery",
+    "surface offload",
+    "assembly and commissioning",
+    "spares and repair logistics"
+  ],
+  "rules": [
+    "Unknown inputs remain null",
+    "No site-specific performance claims until validated",
+    "Preserve existing baseline loads and workbook versions",
+    "No assumption of COSMIC, AIAA or JHU APL endorsement"
+  ]
+}
